@@ -37,7 +37,7 @@ const Experience = () => {
                   <h4 className="text-lg text-cyan-neon font-medium mt-1">Bireena Infotech</h4>
                 </div>
                 <span className="inline-block mt-2 md:mt-0 px-3 py-1 bg-white/10 text-gray-300 text-sm rounded-full border border-white/5">
-                  JULY 2025 - PRESENT
+                  July 2025 - Aug 2026
                 </span>
               </div>
               <ul className="text-gray-400 mt-4 list-disc pl-4 space-y-2 text-sm md:text-base">

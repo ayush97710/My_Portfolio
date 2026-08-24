@@ -9,7 +9,47 @@ const projectData = [
     image: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=2070&auto=format&fit=crop', // Education/Tech placeholder
     tech: ['React Native', 'Firebase', 'Node.js'],
     github: '#',
-    live: '#'
+    live: 'https://play.google.com/store/apps/details?id=com.bireena.testpustak&pcampaignid=web_share'
+  },
+  {
+    title: 'Test Pustak Website',
+    description: 'A comprehensive educational application designed to help students prepare for exams with mock tests and study materials.',
+    image: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=2070&auto=format&fit=crop', // Education/Tech placeholder
+    tech: ['React Native', 'Firebase', 'Node.js'],
+    github: '#',
+    live: 'testpustak.com'
+  },
+  {
+    title: 'Bireena Infotech',
+    description: 'A corporate website showcasing services like web development, SEO, and digital marketing, along with internship programs.',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop', // Corporate placeholder
+    tech: ['WordPress', 'Web Hosting', 'Responsive Design'],
+    github: '#',
+    live: 'https://bireenainfotech.com/'
+  },
+  {
+    title: 'Bireena Internship Portal',
+    description: 'A dedicated internship portal for managing opportunities, applications, and internship programs at Bireena Infotech.',
+    image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=2070&auto=format&fit=crop',
+    tech: ['Web Development', 'Responsive Design', 'Web Hosting'],
+    github: '#',
+    live: 'https://internship.bireenainfotech.com/root/'
+  },
+  {
+    title: 'Bireena HRM & CRM',
+    description: 'A centralized HRM and CRM solution for managing employees, attendance, payroll, clients, leads, projects, and business operations efficiently.',
+    image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=2070&auto=format&fit=crop',
+    tech: ['React', 'JavaScript', 'Tailwind CSS', 'Vite'],
+    github: '#',
+    live: 'https://bireena-hrm-landing.vercel.app/'
+  },
+  {
+    title: 'Champaran Meat House',
+    description: 'A restaurant website featuring its menu, gallery, and online ordering options.',
+    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop', // Restaurant placeholder
+    tech: ['WordPress', 'Web Hosting', 'Responsive Design'],
+    github: '#',
+    live: 'https://champaranmeathouse.com/'
   },
   {
     title: 'Pocket Campus 2.0',
@@ -27,30 +67,7 @@ const projectData = [
     github: 'https://github.com/ayush97710/House_Price_Prediction',
     live: '#'
   },
-  {
-    title: 'Bireena Infotech Website',
-    description: 'A corporate website showcasing services like web development, SEO, and digital marketing, along with internship programs.',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop', // Corporate placeholder
-    tech: ['WordPress', 'Web Hosting', 'Responsive Design'],
-    github: '#',
-    live: 'https://bireenainfotech.com/'
-  },
-  {
-    title: 'Champaran Meat House',
-    description: 'A restaurant website featuring its menu, gallery, and online ordering options.',
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop', // Restaurant placeholder
-    tech: ['WordPress', 'Web Hosting', 'Responsive Design'],
-    github: '#',
-    live: 'https://champaranmeathouse.com/'
-  },
-  {
-    title: 'Surtaal Studio',
-    description: 'A website showcasing musical and recording services with an elegant, modern design.',
-    image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=2070&auto=format&fit=crop', // Studio placeholder
-    tech: ['WordPress', 'Web Hosting', 'Responsive Design'],
-    github: '#',
-    live: 'https://surtaalstudio.com/'
-  }
+  
 ];
 
 const Projects = () => {

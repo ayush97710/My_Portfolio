@@ -4,7 +4,8 @@ import { FaCertificate } from 'react-icons/fa';
 
 const certificationsData = [
   { title: 'TPO Coordinator', issuer: 'College/University' },
-  { title: 'AI & ML Certificate', issuer: 'Relevant Platform' }
+  { title: 'AI & ML Certificate', issuer: 'Prishal Technolabs' },
+  { title: 'NPTEL Certificate', issuer: 'NPTEL/ SWAYAM' }
 ];
 
 const Certifications = () => {

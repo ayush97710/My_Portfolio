@@ -6,7 +6,7 @@ import Skills from './sections/Skills';
 import Experience from './sections/Experience';
 import Education from './sections/Education';
 import Certifications from './sections/Certifications';
-import Achievements from './sections/Achievements';
+import Research from './sections/Research';
 import Projects from './sections/Projects';
 import Testimonials from './sections/Testimonials';
 import Contact from './sections/Contact';
@@ -30,7 +30,7 @@ function App() {
         <Experience />
         <Education />
         <Certifications />
-        <Achievements />
+        <Research />
         <Projects />
         <Testimonials />
         <Contact />

@@ -17,7 +17,7 @@ const projectData = [
     image: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=2070&auto=format&fit=crop', // Education/Tech placeholder
     tech: ['React Native', 'Firebase', 'Node.js'],
     github: '#',
-    live: 'testpustak.com'
+    live: 'https://testpustak.com'
   },
   {
     title: 'Bireena Infotech',
@@ -36,27 +36,19 @@ const projectData = [
     live: 'https://internship.bireenainfotech.com/root/'
   },
   {
-    title: 'Bireena HRM & CRM',
-    description: 'A centralized HRM and CRM solution for managing employees, attendance, payroll, clients, leads, projects, and business operations efficiently.',
-    image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=2070&auto=format&fit=crop',
-    tech: ['React', 'JavaScript', 'Tailwind CSS', 'Vite'],
-    github: '#',
-    live: 'https://bireena-hrm-landing.vercel.app/'
-  },
-  {
-    title: 'Champaran Meat House',
-    description: 'A restaurant website featuring its menu, gallery, and online ordering options.',
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop', // Restaurant placeholder
-    tech: ['WordPress', 'Web Hosting', 'Responsive Design'],
-    github: '#',
-    live: 'https://champaranmeathouse.com/'
-  },
-  {
     title: 'Pocket Campus 2.0',
     description: 'A smart campus assistant app providing real-time updates and notifications for class and campus activities with a continuous Firestore listener service.',
     image: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=2070&auto=format&fit=crop', // Mobile app placeholder
     tech: ['Java', 'Firebase', 'Android Studio', 'XML'],
     github: 'https://github.com/ayush97710/PocketCampus.git',
+    live: '#'
+  },
+  {
+    title: 'Xevrino',
+    description: 'An AI-powered English speaking app built with Kotlin, featuring fun speaking games, AI voice conversations, and pronunciation practice to improve English fluency and confidence.',
+    image: 'https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=2070&auto=format&fit=crop',
+    tech: ['Kotlin', 'AI Voice', 'Firebase', 'Android'],
+    github: '#',
     live: '#'
   },
   {

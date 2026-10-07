@@ -33,7 +33,7 @@ const About = () => {
             </div>
             <div className="flex flex-col items-center p-4 bg-white/5 rounded-xl border border-white/10 hover:border-cyan-neon/30 transition-colors">
               <FaBriefcase className="text-3xl text-cyan-neon mb-3" />
-              <h4 className="font-semibold text-lg text-white">1+ Year Experience</h4>
+              <h4 className="font-semibold text-lg text-white">1 Year Experience</h4>
             </div>
             <div className="flex flex-col items-center p-4 bg-white/5 rounded-xl border border-white/10 hover:border-cyan-neon/30 transition-colors">
               <FaCode className="text-3xl text-cyan-neon mb-3" />

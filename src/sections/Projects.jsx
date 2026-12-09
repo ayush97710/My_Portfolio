@@ -1,23 +1,24 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
+import iotSecurityImg from '../assets/iot-security-monitor.jpg';
 
 const projectData = [
   {
-    title: 'Test Pustak App',
+    title: 'IoT Security Monitor',
+    description: 'A real-time IoT device security and network monitoring platform with LAN/Wi-Fi host & port discovery, and statistical anomaly detection.',
+    image: iotSecurityImg,
+    tech: ['Python', 'Flask', 'SQLite', 'Pandas', 'NumPy', 'Chart.js'],
+    github: '#',
+    live: 'https://sentineliot-monitor.onrender.com/'
+  },
+  {
+    title: 'Earth Kik Pass',
     description: 'A comprehensive educational application designed to help students prepare for exams with mock tests and study materials.',
     image: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=2070&auto=format&fit=crop', // Education/Tech placeholder
     tech: ['React Native', 'Firebase', 'Node.js'],
     github: '#',
     live: 'https://play.google.com/store/apps/details?id=com.bireena.testpustak&pcampaignid=web_share'
-  },
-  {
-    title: 'Test Pustak Website',
-    description: 'A comprehensive educational application designed to help students prepare for exams with mock tests and study materials.',
-    image: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=2070&auto=format&fit=crop', // Education/Tech placeholder
-    tech: ['React Native', 'Firebase', 'Node.js'],
-    github: '#',
-    live: 'https://testpustak.com'
   },
   {
     title: 'Bireena Infotech',
@@ -49,7 +50,7 @@ const projectData = [
     image: 'https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=2070&auto=format&fit=crop',
     tech: ['Kotlin', 'AI Voice', 'Firebase', 'Android'],
     github: '#',
-    live: '#'
+    live: 'https://play.google.com/store/apps/details?id=com.xevino.app'
   },
   {
     title: 'House Price Prediction',
@@ -59,14 +60,14 @@ const projectData = [
     github: 'https://github.com/ayush97710/House_Price_Prediction',
     live: '#'
   },
-  
+
 ];
 
 const Projects = () => {
   return (
     <section id="projects" className="py-20 px-6">
       <div className="container mx-auto">
-        <motion.h2 
+        <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -87,9 +88,9 @@ const Projects = () => {
             >
               {/* Project Image */}
               <div className="relative h-48 overflow-hidden shrink-0">
-                <img 
-                  src={project.image} 
-                  alt={project.title} 
+                <img
+                  src={project.image}
+                  alt={project.title}
                   className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-dark/60 group-hover:bg-dark/20 transition-colors duration-300"></div>

@@ -32,7 +32,7 @@ const Contact = () => {
   return (
     <section id="contact" className="py-20 px-6 relative overflow-hidden">
       <div className="container mx-auto">
-        <motion.h2 
+        <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -43,7 +43,7 @@ const Contact = () => {
 
         <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
           {/* Contact Info */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -57,13 +57,6 @@ const Contact = () => {
             </div>
 
             <div className="flex flex-col gap-6">
-              <a href="mailto:ayush@bireenainfotech.com" className="flex items-center gap-4 group">
-                <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-cyan-neon group-hover:bg-cyan-neon group-hover:text-dark transition-all duration-300 shadow-[0_0_10px_rgba(0,238,255,0.1)]">
-                  <FaEnvelope />
-                </div>
-                <span className="text-gray-300 group-hover:text-white transition-colors">ayush@bireenainfotech.com</span>
-              </a>
-
               <a href="mailto:kr624ayush@gmail.com" className="flex items-center gap-4 group">
                 <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-cyan-neon group-hover:bg-cyan-neon group-hover:text-dark transition-all duration-300 shadow-[0_0_10px_rgba(0,238,255,0.1)]">
                   <FaEnvelope />
@@ -95,7 +88,7 @@ const Contact = () => {
           </motion.div>
 
           {/* Contact Form */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -104,8 +97,8 @@ const Contact = () => {
             <form className="flex flex-col gap-6" onSubmit={onSubmit}>
               <div>
                 <label className="block text-sm font-medium text-gray-400 mb-2">Name</label>
-                <input 
-                  type="text" 
+                <input
+                  type="text"
                   name="name"
                   className="w-full bg-dark/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-neon focus:ring-1 focus:ring-cyan-neon transition-all"
                   placeholder="Your Name"
@@ -114,8 +107,8 @@ const Contact = () => {
               </div>
               <div>
                 <label className="block text-sm font-medium text-gray-400 mb-2">Email</label>
-                <input 
-                  type="email" 
+                <input
+                  type="email"
                   name="email"
                   className="w-full bg-dark/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-neon focus:ring-1 focus:ring-cyan-neon transition-all"
                   placeholder="Your Email"
@@ -124,7 +117,7 @@ const Contact = () => {
               </div>
               <div>
                 <label className="block text-sm font-medium text-gray-400 mb-2">Message</label>
-                <textarea 
+                <textarea
                   name="message"
                   rows="4"
                   className="w-full bg-dark/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-neon focus:ring-1 focus:ring-cyan-neon transition-all resize-none"
